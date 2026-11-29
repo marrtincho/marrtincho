@@ -19,23 +19,23 @@ I focus on engineering complete, production-ready solutions—from data ingestio
 
 ### 🚀 Featured Projects
 
-#### 🏥 [`picai-cspca-DICOM-pipeline`](https://github.com/tu-usuario/picai-cspca-DICOM-pipeline)
-Cascaded 3D deep learning pipeline (**nnU-Net + MedicalNet + LightGBM**) for clinically significant prostate cancer detection, localization, and grading on mpMRI.
-* Validated on real clinical DICOM data with PACS-compatible **DICOM SEG/SR** outputs.
-* Includes honest metric reporting, explicit model limitations, and documented design rationale.
+#### 📅 [`hotel-shift-scheduler-cpsat`]([https://github.com/tu-usuario/hotel-shift-scheduler-cpsat](https://github.com/marrtincho/hotel-shift-scheduler-cpsat)) *(UI in Spanish)*
+Automated front-desk shift scheduling solver built with **Google OR-Tools (CP-SAT)**, self-hosted on my homelab with a **live online demo**. Currently in final tuning ahead of permanent operational adoption.
 
-#### 📈 [`hotel-revenue-forecast`](https://github.com/tu-usuario/hotel-revenue-forecast)
+#### 📈 [`hotel-revenue-forecast`]([https://github.com/tu-usuario/hotel-revenue-forecast](https://github.com/marrtincho/hotel-revenue-forecast))
 30/60/90-day room-type occupancy forecasting system combining pickup modeling and gradient boosting.
 * Built with strict temporal validation, mandatory business baseline comparisons, monotonic constraints for domain consistency, and a non-technical user interface.
 * Documents two real production bugs—model overfitting to stale demand and desynchronized training logic—alongside the diagnostic methods used to catch them.
 
-#### 🏨 [`reception-assistant-rag`](https://github.com/tu-usuario/reception-assistant-rag) *(Docs & UI in Spanish)*
+#### 🏨 [`reception-assistant-rag`]([https://github.com/tu-usuario/reception-assistant-rag](https://github.com/marrtincho/reception-assistant-rag)) *(Docs & UI in Spanish)*
 Internal RAG assistant for hotel front-office teams powered by local LLMs via **Ollama**, answering operational queries directly from real hotel documentation without fine-tuning.
 * **End-to-end architecture (221 tests):** Document ingestion, indexing, retrieval, Streamlit UI, semantic caching of validated answers, and an automated operational diagnostics dashboard.
 * Architectural trade-offs documented in `docs/decisiones/`.
 
-#### 📅 [`hotel-shift-scheduler-cpsat`](https://github.com/tu-usuario/hotel-shift-scheduler-cpsat) *(UI in Spanish)*
-Automated front-desk shift scheduling solver built with **Google OR-Tools (CP-SAT)**, self-hosted on my homelab with a **live online demo**. Currently in final tuning ahead of permanent operational adoption.
+#### 🏥 [`picai-cspca-DICOM-pipeline`]([https://github.com/tu-usuario/picai-cspca-DICOM-pipeline](https://github.com/marrtincho/picai-cspca-DICOM-pipeline))
+Cascaded 3D deep learning pipeline (**nnU-Net + MedicalNet + LightGBM**) for clinically significant prostate cancer detection, localization, and grading on mpMRI.
+* Validated on real clinical DICOM data with PACS-compatible **DICOM SEG/SR** outputs.
+* Includes honest metric reporting, explicit model limitations, and documented design rationale.
 
 ---
 
