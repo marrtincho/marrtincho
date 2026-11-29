@@ -1,59 +1,44 @@
-### Hola, soy Martín 👋
+# Hi, I'm Martín 👋
 
-Developer autodidacta especializado en **Python y Machine Learning**. Llevo 5
-años formándome por mi cuenta — desde fundamentos de programación hasta
-entrenamiento y validación de modelos de deep learning sobre datos clínicos
-reales, entrenamiento de modelos de IA, optimizacion y automatizacion de procesos.
+**Python & Machine Learning Developer** with 5 years of hands-on experience building end-to-end AI systems, mathematical optimization solvers, and automated workflows. 
 
-No vengo de un rol de desarrollo formal todavía, pero mis proyectos son
-sistemas completos de punta a punta: pipelines de ML entrenados y validados,
-apps desplegadas y accesibles online resolviendo problemas de negocio reales,
-y decisiones técnicas documentadas y justificadas, no solo código que
-funciona.
+I focus on engineering complete, production-ready solutions—from data ingestion and strict temporal validation to automated testing, self-hosted deployment, and documented architectural decisions—solving real-world problems across **hospitality operations** and **healthcare imaging**.
 
-#### Stack técnico
-- **Lenguaje:** Python
-- **ML / Deep Learning:** PyTorch, MONAI, nnU-Net, LightGBM, scikit-learn
-- **Imagen médica:** SimpleITK, pydicom, highdicom, DICOM SEG/SR
-- **Backend:** Flask, FastAPI
-- **Datos / RAG:** ChromaDB, embeddings, Ollama
-- **Optimización:** Google OR-Tools (CP-SAT)
-- **Infraestructura:** despliegue self-hosted (homelab), Cloudflare Tunnel
-- **Testing:** pytest
+---
 
-#### Proyectos destacados
+### 🛠 Tech Stack
+* **Languages:** Python
+* **ML & Deep Learning:** PyTorch, MONAI, nnU-Net, LightGBM, scikit-learn
+* **Medical Imaging:** SimpleITK, pydicom, highdicom, DICOM SEG/SR
+* **Optimization:** Google OR-Tools (CP-SAT)
+* **RAG & Local LLMs:** ChromaDB, Embeddings, Ollama
+* **Backend & UI:** FastAPI, Flask, Streamlit
+* **Testing & Infrastructure:** pytest, Self-hosted Homelab, Cloudflare Tunnel
 
-**[picai-cspca-DICOM-pipeline](https://github.com/marrtincho/picai-cspca-DICOM-pipeline)**
-— pipeline de deep learning 3D en cascada (nnU-Net + MedicalNet + LightGBM)
-para detección, localización y gradación de cáncer de próstata clínicamente
-significativo sobre mpMRI, validado sobre DICOM clínico real con salida
-DICOM SEG/SR compatible con PACS. Incluye métricas reportadas honestamente,
-limitaciones explícitas y razonamiento de diseño documentado.
+---
 
-**[reception-assistant-rag](https://github.com/marrtincho/reception-assistant-rag)**
-— asistente RAG de uso interno para el equipo de recepción de un hotel,
-con modelos locales vía Ollama. Responde dudas operativas a partir de la
-documentación del hotel sin entrenar ni ajustar ningún modelo. Sistema
-completo de punta a punta (221 tests): ingesta, embeddings/indexado,
-retrieval, generación e interfaz Streamlit, con caché semántico de
-respuestas validadas y una pestaña de métricas con diagnóstico operativo
-automático. Decisiones técnicas documentadas en `docs/decisiones/`.
+### 🚀 Featured Projects
 
-**[hotel-revenue-forecast](https://github.com/marrtincho/hotel-revenue-forecast)**
-— previsión de ocupación por tipo de habitación a 30/60/90 días mediante
-pickup forecasting y gradient boosting. Validación temporal estricta,
-comparación obligatoria contra baselines de negocio, restricciones monótonas
-para forzar coherencia con la lógica del dominio, e interfaz para usuarios no
-técnicos. Documenta dos bugs reales de producción —un modelo sobreajustado que
-había dejado de responder a la demanda actual, y lógica de entrenamiento
-duplicada que se desincronizó— junto al método que los detectó.
+#### 🏥 [`picai-cspca-DICOM-pipeline`](https://github.com/tu-usuario/picai-cspca-DICOM-pipeline)
+Cascaded 3D deep learning pipeline (**nnU-Net + MedicalNet + LightGBM**) for clinically significant prostate cancer detection, localization, and grading on mpMRI.
+* Validated on real clinical DICOM data with PACS-compatible **DICOM SEG/SR** outputs.
+* Includes honest metric reporting, explicit model limitations, and documented design rationale.
 
-**[hotel-shift-scheduler-cpsat](https://github.com/marrtincho/hotel-shift-scheduler-cpsat)**
-— sistema de optimización de turnos de recepción con Google OR-Tools
-(CP-SAT), desplegado y en uso online desde mi propio homelab
-([demo en vivo](https://horarios.lobbysoftware.dpdns.org/)). Actualmente en
-fase de ajuste antes de su adopción formal y definitiva.
+#### 📈 [`hotel-revenue-forecast`](https://github.com/tu-usuario/hotel-revenue-forecast)
+30/60/90-day room-type occupancy forecasting system combining pickup modeling and gradient boosting.
+* Built with strict temporal validation, mandatory business baseline comparisons, monotonic constraints for domain consistency, and a non-technical user interface.
+* Documents two real production bugs—model overfitting to stale demand and desynchronized training logic—alongside the diagnostic methods used to catch them.
 
-#### Contacto
-- Email: mropero21@gmail.com
-- LinkedIn: [linkedin.com/in/martin-ropero](https://linkedin.com/in/martin-ropero/)
+#### 🏨 [`reception-assistant-rag`](https://github.com/tu-usuario/reception-assistant-rag) *(Docs & UI in Spanish)*
+Internal RAG assistant for hotel front-office teams powered by local LLMs via **Ollama**, answering operational queries directly from real hotel documentation without fine-tuning.
+* **End-to-end architecture (221 tests):** Document ingestion, indexing, retrieval, Streamlit UI, semantic caching of validated answers, and an automated operational diagnostics dashboard.
+* Architectural trade-offs documented in `docs/decisiones/`.
+
+#### 📅 [`hotel-shift-scheduler-cpsat`](https://github.com/tu-usuario/hotel-shift-scheduler-cpsat) *(UI in Spanish)*
+Automated front-desk shift scheduling solver built with **Google OR-Tools (CP-SAT)**, self-hosted on my homelab with a **live online demo**. Currently in final tuning ahead of permanent operational adoption.
+
+---
+
+### 📫 Contact
+* **Email:** mropero21@gmail.com
+* **LinkedIn:** [linkedin.com/in/martin-ropero](https://www.linkedin.com/in/martin-ropero)
